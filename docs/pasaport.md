@@ -9,3 +9,5 @@ Ziyaret edilen durağa dokununca pasaporta damga eklenir. Bu örnekte sekiz dura
 <img src="../gorseller/pasaport.jpg" alt="Gezi pasaportu" width="360">
 
 [← Rota haritası](rota.md) &nbsp; · &nbsp; [YBSK Kadrajı →](kadraj.md) &nbsp; · &nbsp; [English](../README.en.md)
+
+[49 ekran görüntüsünün tamamı →](galeri.md)

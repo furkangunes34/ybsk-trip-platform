@@ -9,3 +9,5 @@ Her durakta yeni bir çekim önerisi belirir. Katılımcı fotoğraf çekebilir,
 <img src="../gorseller/kadraj.jpg" alt="YBSK Kadrajı" width="360">
 
 [← Gezi pasaportu](pasaport.md) &nbsp; · &nbsp; [Proje dokümanı →](proje.md) &nbsp; · &nbsp; [English](../README.en.md)
+
+[49 ekran görüntüsünün tamamı →](galeri.md)

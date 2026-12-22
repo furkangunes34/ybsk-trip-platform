@@ -6,13 +6,35 @@
 
 ## Mobil deneyim
 
+[**49 ekran görüntüsünü incele →**](docs/galeri.md) &nbsp; · &nbsp; [Moderatör ekranları](docs/galeri.md#grup-12)
+
+### Yoklamadan hatıra biletine
+
+<p align="center">
+  <a href="gorseller/bugun.jpg"><img src="gorseller/bugun.jpg" width="32%" alt="Bugün"></a>
+  <a href="gorseller/otobus.jpg"><img src="gorseller/otobus.jpg" width="32%" alt="Durakta"></a>
+  <a href="gorseller/bilet.jpg"><img src="gorseller/bilet.jpg" width="32%" alt="Bilet indirme"></a>
+</p>
+
+### Yürüyüş rotası, pasaport ve kamera
+
 <p align="center">
   <a href="docs/rota.md"><img src="gorseller/rota.jpg" width="32%" alt="Rota haritası"></a>
   <a href="docs/pasaport.md"><img src="gorseller/pasaport.jpg" width="32%" alt="Gezi pasaportu"></a>
   <a href="docs/kadraj.md"><img src="gorseller/kadraj.jpg" width="32%" alt="YBSK Kadrajı"></a>
 </p>
 
-*Görüntüyü büyütmek ve ilgili adımı incelemek için bir ekran seç.*
+### Gezi ekibinin kullandığı araçlar
+
+<p align="center">
+  <a href="gorseller/kisayollar.jpg"><img src="gorseller/kisayollar.jpg" width="32%" alt="Kısayollar"></a>
+  <a href="gorseller/hizli-duyuru.jpg"><img src="gorseller/hizli-duyuru.jpg" width="32%" alt="Hızlı duyuru"></a>
+  <a href="gorseller/arac-yoklama.jpg"><img src="gorseller/arac-yoklama.jpg" width="32%" alt="Araç yoklaması"></a>
+</p>
+
+Galeride katılımcılar için 34, gezi ekibi için 15 görüntü var. Çekimlerde canlı sistemden bağımsız bir kopya ve örnek veriler kullanıldı.
+
+[**49 ekran görüntüsünü incele →**](docs/galeri.md) &nbsp; · &nbsp; [Moderatör ekranları](docs/galeri.md#grup-12)
 
 ## Gezi sırasında nasıl kullanılıyor?
 

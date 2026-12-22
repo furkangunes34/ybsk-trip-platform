@@ -6,13 +6,35 @@
 
 ## Mobile experience
 
+[**Browse all 49 screenshots →**](docs/galeri.md) &nbsp; · &nbsp; [Organizer tools](docs/galeri.md#grup-12)
+
+### From check-in to the souvenir ticket
+
+<p align="center">
+  <a href="gorseller/bugun.jpg"><img src="gorseller/bugun.jpg" width="32%" alt="Today"></a>
+  <a href="gorseller/otobus.jpg"><img src="gorseller/otobus.jpg" width="32%" alt="At the stop"></a>
+  <a href="gorseller/bilet.jpg"><img src="gorseller/bilet.jpg" width="32%" alt="Download ticket"></a>
+</p>
+
+### Walking route, passport and camera
+
 <p align="center">
   <a href="docs/rota.md"><img src="gorseller/rota.jpg" width="32%" alt="Route map"></a>
   <a href="docs/pasaport.md"><img src="gorseller/pasaport.jpg" width="32%" alt="Travel passport"></a>
   <a href="docs/kadraj.md"><img src="gorseller/kadraj.jpg" width="32%" alt="YBSK photo gallery"></a>
 </p>
 
-*Select any screen to open the walkthrough.*
+### Behind the scenes
+
+<p align="center">
+  <a href="gorseller/kisayollar.jpg"><img src="gorseller/kisayollar.jpg" width="32%" alt="Shortcuts"></a>
+  <a href="gorseller/hizli-duyuru.jpg"><img src="gorseller/hizli-duyuru.jpg" width="32%" alt="Announcement"></a>
+  <a href="gorseller/arac-yoklama.jpg"><img src="gorseller/arac-yoklama.jpg" width="32%" alt="Attendance"></a>
+</p>
+
+The gallery includes 34 participant views and 15 organizer views, captured in an isolated copy with sample data.
+
+[**Browse all 49 screenshots →**](docs/galeri.md) &nbsp; · &nbsp; [Organizer tools](docs/galeri.md#grup-12)
 
 ## The trip
 

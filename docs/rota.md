@@ -9,3 +9,5 @@ Keşfet sekmesinde **Rota haritası** açılır. Katılımcı Erzurum Kalesi ve 
 <img src="../gorseller/rota.jpg" alt="Rota haritası" width="360">
 
 [← Proje](../README.md) &nbsp; · &nbsp; [Gezi pasaportu →](pasaport.md) &nbsp; · &nbsp; [English](../README.en.md)
+
+[49 ekran görüntüsünün tamamı →](galeri.md)
