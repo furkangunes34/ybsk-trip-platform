@@ -39,3 +39,5 @@ Gezi ekibi ile katılımcıların ihtiyaçlarını belirledim, mobil ekranların
 | Medya depolama | Fotoğraf ve kısa video akışı |
 
 Bu portföy için canlı hizmetlere bağlanmadan uygulamanın gerçek arayüzünden ekran görüntüleri aldım. Ekranlardaki durak seçimleri örnektir. Depoda yalnızca tanıtım belgeleri ve görseller bulunur.
+
+[← Ana sayfa](../README.md) &nbsp; · &nbsp; [Ekran turu](rota.md) &nbsp; · &nbsp; [English](../README.en.md)
